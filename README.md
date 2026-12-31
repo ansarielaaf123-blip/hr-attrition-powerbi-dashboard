@@ -4,7 +4,8 @@ Power BI dashboard analyzing employee attrition, department trends, overtime imp
 
 ## Dashboard Preview
 
-![HR Attrition Analytics Dashboard](Screenshot%202026-12-31%20104438.png)
+![HR Attrition Analytics Dashboard](dashboard.png)
+
 
 ## Key KPIs
 - **Total Employees:** 289
